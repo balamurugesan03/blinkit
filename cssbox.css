@@ -1,0 +1,134 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family:"Gabarito", sans-serif;
+}
+
+
+
+.container{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    width: 1300px;
+    margin: 25px;
+     border-radius: 19px;
+
+}
+
+.one{
+    font-size: 60px;
+}
+
+.button{
+    background-color: red;
+    color:white;
+    margin-top: 40px;
+     border-radius: 19px;
+
+
+}
+
+.two{
+    font-size: 30px;
+}
+
+
+.container2{
+    padding: 20px;
+}
+
+
+.container2_p{
+    margin: 10px;
+}
+
+.about_h{
+    padding-left: 10px;
+    font-size: 55px;
+    background-color: red;
+    color: white;
+    display: inline;
+     border-radius: 19px;
+    
+}
+
+.container3{
+    padding: 20px;
+    background-color: orangered;
+    color: white;
+    display: inline-block;
+    margin: 20px;
+     border-radius: 19px;
+}
+
+.ul_1{
+    padding-left: 30px;
+    margin: 10px;
+}
+
+.container4{
+    padding: 20px;
+    background-color: purple;
+    color: white;
+    display: inline-block;
+    border-radius: 19px;
+}
+
+.container5{
+
+    padding: 20px;
+    background-color: black;
+    color: white;
+    margin: 20px;
+     border-radius: 19px;
+}
+
+
+.container6{
+
+    padding: 20px;
+    margin-top: 20px;
+    margin: 20px;
+}
+
+.input_1{
+
+    margin-left: 10px;
+}
+
+.input_2,.input_3 ,.input_1{
+
+    margin-top: 14px;
+      margin-left: 10px;
+      border-style: none;
+      border-bottom: solid black 2px;
+}
+
+
+.submit{
+    margin-top: 20px;
+    margin-left: 30px;
+    background-color: orangered;
+    padding: 10px;
+    font-size: 10px;
+    color: white;
+}
+
+.reset{
+     background-color: orangered;
+    padding: 10px;
+    font-size: 10px;
+    color: white;
+
+}
+
+
+
+
+
